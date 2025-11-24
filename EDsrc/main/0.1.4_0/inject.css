@@ -1,0 +1,55 @@
+.ByrdhouseOverlay {
+  all: revert;
+  margin: 0;
+  border: none;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 999999999999;
+  padding: 30px;
+  position: fixed !important;
+  left: 50%;
+  transform: translateX(-50%);
+  top: calc(100vh - 200px);
+  height: fit-content;
+  border-radius: 20px;
+  font-family: sans-serif;
+}
+
+.ByrdhouseOverlay:hover {
+  cursor: grab;
+}
+
+.ByrdhouseOverlay .Overlay {
+  position: relative;
+  white-space: pre-line;
+}
+
+.ByrdhouseOverlay .Overlay .LowMinutesWarning {
+  color: #e76399;
+  position: absolute;
+  top: -24px;
+  left: 2px;
+  font-size: 14px;
+}
+
+.ByrdhouseOverlay .Overlay .LowMinutesWarning:hover {
+  cursor: pointer;
+}
+
+.ByrdhouseOverlay .Overlay .Captions {
+  color: white;
+  font-style: arial;
+  text-align: left;
+  width: 42ch;
+  min-width: 42ch;
+  max-width: 42ch;
+  overflow: hidden;
+}
+
+.ByrdhouseOverlay .Overlay .Captions.TwitchFullscreen {
+  overflow-y: scroll;  
+}
+
+/*  CSS below hides the scrollbar. This works only for Chrome/Chromium browsers */
+.ByrdhouseOverlay .Overlay .Captions.TwitchFullscreen::-webkit-scrollbar { 
+  display: none;
+}

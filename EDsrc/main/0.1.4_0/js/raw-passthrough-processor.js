@@ -1,0 +1,1 @@
+(()=>{"use strict";class s extends AudioWorkletProcessor{process(s,r){const e=s[0],o=r[0];for(let s=0;s<e.length;++s)o[s].set(e[s]);return this.port.postMessage(o[0].buffer),!0}}registerProcessor("raw-passthrough-processor",s)})();
